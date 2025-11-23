@@ -71,7 +71,7 @@ def train_mnist_model():
     history = model.fit(
         x_train, y_train,
         batch_size=128,
-        epochs=5,
+        epochs=20,
         validation_data=(x_test, y_test),
         verbose=1
     )
