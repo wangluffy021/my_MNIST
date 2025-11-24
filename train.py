@@ -25,11 +25,11 @@ def load_and_preprocess_data():
 def create_cnn_model():
     """创建CNN模型"""
     model = keras.Sequential([
-        # 第一个卷积层
-        layers.Conv2D(32, (3, 3), activation='relu', input_shape=(28, 28, 1)),
+        # 第一个卷积层及第一个池化层（最大池化））
+        layers.Conv2D(64, (3, 3), activation='relu', input_shape=(28, 28, 1)),
         layers.MaxPooling2D((2, 2)),
         
-        # 第二个卷积层
+        # 第二个卷积层及第二个池化层（最大池化））
         layers.Conv2D(64, (3, 3), activation='relu'),
         layers.MaxPooling2D((2, 2)),
         
